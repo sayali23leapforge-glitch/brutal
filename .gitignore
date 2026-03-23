@@ -1,0 +1,39 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Node/Vite
+node_modules/
+dist/
+
+# Java heap dumps (can be gigabytes)
+*.hprof
+
+# Dart/Flutter build artifacts
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub/
+**/.pub-cache/
+**/pubspec.lock
+
+# Flutter platform/generated
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Pods/
+**/android/.gradle/
+**/android/local.properties
+**/GeneratedPluginRegistrant.*
+
+# IDE and project metadata
+*.iml
